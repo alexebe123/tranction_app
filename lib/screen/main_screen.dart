@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:tranction_app/Notifiers/api_service.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
